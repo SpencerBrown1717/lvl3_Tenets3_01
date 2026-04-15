@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Claw.dius Maximus</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--cream:#F2F0EB;--ink:#0E0D0A;--mid:#6B6860;--faint:#BEBAB2;--rule:#D4D0C8}
+html{font-size:16px}
+body{font-family:'DM Mono',monospace;background:var(--cream);color:var(--ink);min-height:100vh}
+
+nav{display:flex;justify-content:space-between;align-items:center;padding:28px 48px;border-bottom:1px solid var(--rule)}
+.nav-brand{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);text-decoration:none}
+.nav-links{display:flex;gap:40px}
+.nav-links a{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--mid);text-decoration:none;transition:color .15s}
+.nav-links a:hover{color:var(--ink)}
+
+.label-row{padding:56px 48px 0;display:flex;align-items:center;gap:20px}
+.page-label{font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--faint)}
+.label-rule{flex:1;height:1px;background:var(--rule)}
+
+.tenets{padding:0 48px 96px}
+.tenet{
+  display:grid;
+  grid-template-columns:80px 1fr 1fr;
+  gap:0 48px;
+  padding:56px 0;
+  border-bottom:1px solid var(--rule);
+  align-items:start;
+}
+.tenet:first-child{border-top:1px solid var(--rule);margin-top:40px}
+.t-num{font-size:10px;letter-spacing:.12em;color:var(--faint);padding-top:6px}
+.t-head{font-family:'Cormorant Garamond',serif;font-size:52px;font-weight:300;line-height:.92;letter-spacing:-.02em}
+.t-head em{font-style:italic}
+.t-body{font-size:11.5px;line-height:1.9;color:var(--mid);padding-top:6px}
+.t-body strong{color:var(--ink);font-weight:400}
+
+.closing{padding:72px 48px 96px;display:flex;flex-direction:column;align-items:flex-start;gap:32px}
+.closing-text{font-family:'Cormorant Garamond',serif;font-size:38px;font-weight:300;line-height:1.1;letter-spacing:-.015em;max-width:560px}
+.closing-text em{font-style:italic}
+.cta-row{display:flex;gap:16px;flex-wrap:wrap}
+.btn-ink{height:46px;padding:0 28px;background:var(--ink);color:var(--cream);border:1px solid var(--ink);font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;transition:background .18s,color .18s}
+.btn-ink:hover{background:transparent;color:var(--ink)}
+.btn-ghost{height:46px;padding:0 28px;background:transparent;color:var(--ink);border:1px solid var(--rule);font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;transition:border-color .18s}
+.btn-ghost:hover{border-color:var(--ink)}
+
+footer{padding:28px 48px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;align-items:center}
+.f-copy{font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+.f-links{display:flex;gap:28px}
+.f-links a{font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);text-decoration:none;transition:color .15s}
+.f-links a:hover{color:var(--mid)}
+
+@media(max-width:768px){
+  nav,footer{padding:24px 28px}
+  .label-row{padding:40px 28px 0}
+  .tenets{padding:0 28px 64px}
+  .tenet{grid-template-columns:1fr;gap:20px;padding:40px 0}
+  .t-head{font-size:40px}
+  .closing{padding:52px 28px 72px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="nav-brand" href="#">Claw.dius Maximus</a>
+  <div class="nav-links">
+    <a href="#">How it works</a>
+    <a href="#">Product</a>
+    <a href="#">Contact</a>
+  </div>
+</nav>
+
+<div class="label-row">
+  <span class="page-label">Our beliefs</span>
+  <div class="label-rule"></div>
+</div>
+
+<section class="tenets">
+
+  <div class="tenet">
+    <div class="t-num">01</div>
+    <h2 class="t-head">Save<br><em>your time.</em></h2>
+    <p class="t-body">
+      Every minute spent on configuration is a minute<br>
+      not spent on the work that matters. We obsess over<br>
+      removing friction so you never have to think about<br>
+      <strong>setup, installs, or infrastructure</strong> again.<br><br>
+      Your time is the only thing you cannot get back.<br>
+      We treat it that way.
+    </p>
+  </div>
+
+  <div class="tenet">
+    <div class="t-num">02</div>
+    <h2 class="t-head">Help<br><em>the world.</em></h2>
+    <p class="t-body">
+      The best technology is the kind that disappears,<br>
+      leaving only the outcome. When powerful tools are<br>
+      <strong>simple enough for anyone to use</strong>, the people who<br>
+      benefit aren't just developers. It's researchers,<br>
+      teachers, builders, and thinkers everywhere.<br><br>
+      We make Open Claw accessible to all of them.
+    </p>
+  </div>
+
+  <div class="tenet">
+    <div class="t-num">03</div>
+    <h2 class="t-head">Remove<br><em>every wall.</em></h2>
+    <p class="t-body">
+      Complexity is a tax. It falls hardest on people with<br>
+      the least time and fewest resources. We refuse to<br>
+      accept that as inevitable. <strong>Open infrastructure,<br>
+      zero configuration, instant access</strong> these aren't<br>
+      features. They are the mission.<br><br>
+      Nothing should stand between a person and their work.
+    </p>
+  </div>
+
+</section>
+
+<section class="closing">
+  <p class="closing-text">Build a <em>beautiful</em><br>world.</p>
+  <div class="cta-row">
+    
+    <a class="btn-ink" href="index.html">Return home</a>
+  </div>
+</section>
+
+<footer>
+  <div class="f-copy">© 2025 Level 3 AI</div>
+  <div class="f-links">
+    <a href="#">Terms</a>
+    <a href="#">Privacy</a>
+    <a href="mailto:contact@lvl3.ai">Contact</a>
+  </div>
+</footer>
+
+</body>
+</html>
